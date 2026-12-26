@@ -1,0 +1,11 @@
+name: HeroPlugin
+version: '1.0'
+main: me.hero.HeroPlugin
+api-version: '26.4'
+commands:
+  hero:
+    description: Выбор супергероя
+    usage: /hero [off]
+permissions:
+  hero.use:
+    default: true
